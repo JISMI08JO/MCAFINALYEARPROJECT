@@ -1,0 +1,489 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --primary: {{MAIN_COLOR}};
+    --secondary: {{SECOND_COLOR}};
+    --light: #F7F7F7;
+    --dark: #000000;
+    --white: #ffffff;
+    --background: #333;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    line-height: 160%;
+    color: var(--dark);
+    background: var(--background);
+    background-size: cover;
+    background-attachment: fixed;
+    box-sizing: border-box;
+    margin: auto;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+}
+
+body::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    content: "";
+    width: 100%;
+}
+
+#business-card {
+    max-width: 400px;
+    padding: 10px 10px 0px 10px;
+    margin: auto;
+    display: block;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.main-card-sec {
+    position: relative;
+    margin-top: 15px;
+    overflow: hidden;
+}
+/* Contact details section starts */
+
+#contact-sec {
+    position: relative;
+    background: var(--light);
+    border: 5px solid var(--primary);
+}
+
+#contact-sec .contact-details-sec {
+    background-color: var(--light);
+    margin-top: -46px;
+}
+
+#contact-sec h2 {
+    font-family: "Anton", sans-serif !important;
+    font-size: 24px;
+}
+
+#contact-sec h2 span {
+    color: var(--primary) !important;
+}
+
+#contact-sec .contact-details-sec .container {
+    position: relative;
+    z-index: 999;
+}
+
+#contact-sec .contact-details-sec .contact-details-with-icon {
+    color: var(--dark);
+    display: block;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    padding-right: 15px;
+    overflow: hidden;
+    position: relative;
+}
+
+#contact-sec .contact-details-sec .contact-details-with-icon .icon {
+    display: flex;
+    align-items: center;
+    float: left;
+    margin-right: 5px;
+    border-radius: 50px;
+}
+
+#contact-sec .contact-details-sec .contact-details-with-icon .icon img {
+    margin: auto;
+    display: block;
+}
+
+#contact-sec .contact-details-sec .contact-details-with-icon .icon a {
+    margin: auto;
+    display: block;
+    margin-right: 10px;
+    margin: auto;
+    display: block;
+}
+
+#contact-sec .contact-details-sec .contact-details-with-icon .content {
+    margin-left: 40px;
+}
+
+#contact-sec .contact-details-sec .contact-details-with-icon .content a {
+    color: var(--dark);
+    text-decoration: none;
+    word-break: break-word;
+    font-weight: 400;
+    margin-bottom: 0;
+    line-height: 160%;
+}
+
+@media (min-width: 568px) {
+    #contact-sec .contact-details-sec .contact-details-with-icon .content a {
+        font-size: 15px;
+    }
+}
+
+.main-content-box {
+    position: relative;
+    margin-top: 50px;
+}
+
+.profile-photo {
+    max-width: 118px;
+    border: 3px solid var(--primary);
+    border-radius: 50%;
+}
+
+.profile-photo {
+    width: 140px;
+    background: var(--secondary);
+    margin-top: -50px;
+    border-radius: 50%;
+}
+
+.profile-img {
+    margin-top: 17%;
+    margin-left: 32%;
+}
+
+p.subtitle {
+    font-style: normal;
+    text-align: left;
+    line-height: 150%;
+    letter-spacing: 0.05em;
+    position: relative;
+    font-weight: 400;
+    font-size: 14px;
+    color: rgba(21, 21, 21, 0.8901960784);
+}
+
+h1 {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 25px;
+    margin: 0px;
+    text-align: left;
+    z-index: 999;
+    position: relative;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0px !important;
+}
+
+.profile-divider {
+    background: var(--white);
+    height: 8px;
+    width: 100%;
+}
+
+.content.address-content {
+    overflow: hidden;
+}
+/* Contact details section ends */
+/* Connect Now section starts */
+section#connect-sec {
+    padding: 15px;
+    z-index: 999;
+    -webkit-backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
+    position: relative;
+    background: var(--light);
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+section#connect-sec h3 {
+    color: var(--primary) !important;
+    font-family: "Anton", sans-serif !important;
+    font-size: 26px;
+    font-style: normal;
+}
+
+section#connect-sec #connect-links {
+    position: relative;
+    background: var(--light);
+    padding: 20px 0 10px;
+    right: 0px;
+    width: 100%;
+}
+
+section#connect-sec #connect-links ul li {
+    display: block;
+    padding: 8px 10px 8px 36px;
+    margin: 5px;
+    border: 1px solid var(--primary);
+    border-radius: 5px;
+    color: var(--white);
+    list-style: none;
+    width: 100%;
+    margin: 10px 0;
+}
+
+@media (max-width: 358px) {
+    section#connect-sec #connect-links ul li {
+        width: 100%;
+    }
+}
+
+section#connect-sec #connect-links ul li a img {
+    display: block;
+    display: inline-block;
+    width: auto;
+    height: 21px;
+    font-size: 15px;
+    border-radius: 50%;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+section#connect-sec #connect-links ul li:last-child {
+    width: 100%;
+}
+
+section#connect-sec #connect-links ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+}
+
+ol,
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+/* Connect Now section ends */
+/* Downloads section Starts here */
+section#download-sec {
+    padding: 15px;
+    z-index: 999;
+    -webkit-backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
+    position: relative;
+    background: var(--light);
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+section#download-sec h3 {
+    color: var(--primary) !important;
+    font-size: 26px;
+    font-style: normal;
+}
+
+.btn {
+    background-color: var(--primary);
+    border: none;
+    color: var(--white);
+    padding: 12px 30px;
+    cursor: pointer;
+    font-size: 20px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.btn a {
+    color: var(--white);
+}
+
+.btn:hover {
+    background-color: var(--secondary);
+}
+/* Downloads  section ends here */
+/* Social media links section starts here */
+#social-link {
+    padding: 12px 0;
+    background: var(--light);
+}
+
+.social-link-sec {
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 999;
+
+}
+
+.social-link-sec div {
+    margin-top: 10px;
+    width: 70px;
+    height: 70px;
+    margin: 15px auto;
+    display: block;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.social-link-sec a {
+    color: var(--dark);
+    margin: auto;
+    display: block;
+}
+
+.social-link-sec img {
+    width: 45px !important;
+    position: relative;
+    z-index: 10;
+    border-radius: 50%;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+/* Social media links section ends here  */
+/* ezycrd links section starts here */
+#ezycrd-link {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+a {
+    text-decoration: none;
+}
+
+#ezycrd-link .transprent-btns {
+    padding: 3px 20px;
+    font-size: 12px;
+    font-weight: 500;
+    background: transparent;
+    border: 0;
+    color: var(--dark) !important;
+    outline: 0;
+    transition: all ease-in-out;
+}
+/* ezycrd section links ends here */
+/* footer-box css starts here */
+.footer-box-sec {
+    background-color: var(--primary);
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    z-index: 9999;
+    margin-top: 10px;
+}
+
+.footer-box-sec #business-card {
+    padding: 0;
+    position: relative;
+    margin-bottom: 0px;
+}
+
+@media (min-width: 600px) {
+    .footer-box-sec #business-card {
+        max-width: 600px !important;
+        overflow: hidden;
+    }
+}
+
+.footer-box-sec #business-card .main-card-sec {
+    overflow: hidden !important;
+}
+
+.footer-box-sec .main-card-sec {
+    position: relative;
+    background: var(--primary) !important;
+    padding: 0;
+    margin-top: 0px;
+    overflow: hidden;
+}
+
+@media (min-width: 331px) and (max-width: 400px) {
+    .footer-box-sec .main-card-sec .nav {
+        margin: 0px 10px;
+    }
+}
+
+.footer-box-sec .nav {
+    flex-wrap: nowrap !important;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+
+.footer-box-sec .main-card-sec .nav {
+    display: flex;
+    align-items: end;
+    margin: 0px auto !important;
+    display: flex;
+    align-items: end;
+    max-width: 400px;
+    justify-content: center;
+}
+
+@media (min-width: 600px) {
+    .footer-box-sec .nav {
+        flex-wrap: nowrap !important;
+        overflow-x: hidden;
+        overflow-y: hidden;
+    }
+}
+
+.footer-box-sec .main-card-sec .nav li a {
+    color: var(--dark) !important;
+    font-size: 13px;
+    width: -moz-max-content;
+    width: fit-content;
+    font-weight: 400;
+    padding: 0.5rem 15px;
+    margin: 10px 6px;
+    background: var(--white);
+}
+
+.footer-box-sec .main-card-sec .nav li a img {
+    margin: auto;
+    height: auto;
+    width: 22px;
+    -o-object-fit: contain;
+    object-fit: contain;
+}
+/* footer-box css ends here */
+/* share css starts here */
+.share {
+    max-width: 45px;
+    width: 100%;
+    overflow: hidden;
+    position: fixed;
+    bottom: 15%;
+    right: 4%;
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: 0px 0px 16px 7px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    height: 47px;
+    z-index: 999;
+}
+
+.share .share__header {
+    padding: 10px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.share .share__header .plus {
+    display: inline-block;
+    padding: 0px;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.share .share__content {
+    padding: 0px 5px;
+}
+
+.share .share__content .item {
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    transform: translateX(-150%);
+}
+
+.share .share__content .item.reveal {
+    transition-delay: 0.5s;
+    transition: transform 0.3s ease;
+    transform: translateX(0);
+}
+/* share ends here */

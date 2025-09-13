@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Gayatri",
+        "tag.profile.date": "20241223T065207",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Gayatri",
+                    "field2": "Gayatri Industires",
+                    "field3": "9552323232",
+                    "field4": "pooja@gmail.com",
+                    "field5": "https:\/\/ezycrd.com\/",
+                    "field6": "1234 Elm Street Springfield, IL 62704 USA ",
+                    "field7": "Finance",
+                    "field8": "Devlopers"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Gayatri\nGayatri Industires\n1234 Elm Street Springfield, IL 62704 USA \n9552323232\npooja@gmail.com\nhttps:\/\/ezycrd.com\/\nDevlopers\nFinance\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Gayatri\nORG:Gayatri Industires\nADR:;;1234 Elm Street Springfield, IL 62704 USA ;;;;;\nTEL:9552323232\nEMAIL:pooja@gmail.com\nURL:https:\/\/ezycrd.com\/\nTITLE:Devlopers\nNOTE:Finance\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

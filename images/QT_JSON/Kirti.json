@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Kirti",
+        "tag.profile.date": "20250108T062856",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Kirti",
+                    "field2": "AAAAAA",
+                    "field3": "9421352038",
+                    "field4": "dhatrakkaruna2000@gmail.com",
+                    "field5": "https:\/\/www.sanklecha.in\/",
+                    "field6": "Office No. 53, Business Bay, Shri Hari Narayan Kute Marg, Mumbai Naka, Matoshree Nagar, Nashik, Maharashtra 422002",
+                    "field7": "Director Test",
+                    "field8": "Director"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Kirti\nAAAAAA\nOffice No. 53, Business Bay, Shri Hari Narayan Kute Marg, Mumbai Naka, Matoshree Nagar, Nashik, Maharashtra 422002\n9421352038\ndhatrakkaruna2000@gmail.com\nhttps:\/\/www.sanklecha.in\/\nDirector\nDirector Test\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Kirti\nORG:AAAAAA\nADR:;;Office No. 53, Business Bay, Shri Hari Narayan Kute Marg, Mumbai Naka, Matoshree Nagar, Nashik, Maharashtra 422002;;;;;\nTEL:9421352038\nEMAIL:dhatrakkaruna2000@gmail.com\nURL:https:\/\/www.sanklecha.in\/\nTITLE:Director\nNOTE:Director Test\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

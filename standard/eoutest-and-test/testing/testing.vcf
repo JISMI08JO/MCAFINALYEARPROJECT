@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:Testing
+N;CHARSET=UTF-8:Testing;
+UID;CHARSET=UTF-8:UID
+EMAIL;CHARSET=UTF-8;type=WORK,INTERNET:kirti.keswani2001@gmail.com
+TEL;TYPE=CELL:+911345165782
+ADR;CHARSET=UTF-8;TYPE=WORK:flat no 7 , jai mata di society opp seva kunj panchavati, nashik;;
+TITLE;CHARSET=UTF-8:Web Developer
+ORG;CHARSET=UTF-8:EOUTest and test
+URL;CHARSET=UTF-8:https://www.abc.com
+URL;TYPE=WORK;CHARSET=UTF-8:<?= base_url('standard/' . strtolower(str_replace(' ', '-', 'EOUTest and test')) . '/' . strtolower(str_replace(' ', '-', 'EOUTest and test'))) ?>
+REV:2023-05-09T19:31:12.155Z
+End:VCARD

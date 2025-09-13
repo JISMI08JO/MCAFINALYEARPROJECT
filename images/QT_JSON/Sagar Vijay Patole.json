@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Sagar Vijay Patole",
+        "tag.profile.date": "20250318T061649",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Sagar Vijay Patole",
+                    "field2": "Omkar Physically Handicap Rehabilitation Center",
+                    "field3": "9764458586",
+                    "field4": "Ophrc.clinic@gmail.com",
+                    "field5": "",
+                    "field6": "Row house no. 7, opp. global int.school, omkar nagar, next to S.T workshop, peth road",
+                    "field7": "",
+                    "field8": "BPO(Mumbai), RCI RG No. A13448 Consultant Prosthetist & Orthotist Propritor"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Sagar Vijay Patole\nOmkar Physically Handicap Rehabilitation Center\nRow house no. 7, opp. global int.school, omkar nagar, next to S.T workshop, peth road\n9764458586\nOphrc.clinic@gmail.com\n\nBPO(Mumbai), RCI RG No. A13448 Consultant Prosthetist & Orthotist Propritor\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Sagar Vijay Patole\nORG:Omkar Physically Handicap Rehabilitation Center\nADR:;;Row house no. 7, opp. global int.school, omkar nagar, next to S.T workshop, peth road;;;;;\nTEL:9764458586\nEMAIL:Ophrc.clinic@gmail.com\nURL:\nTITLE:BPO(Mumbai), RCI RG No. A13448 Consultant Prosthetist & Orthotist Propritor\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

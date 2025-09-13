@@ -1,0 +1,94 @@
+#about-us-sec{ 
+    padding: 20px 0;
+    background:var(--lightbg);
+}
+#about-us-sec .title-box h3 {
+    color: var(--primary) !important;
+    font-size: 23px;
+    font-style: normal;
+    font-weight: 650;
+    line-height: 25px;
+}
+.au-sec .icon {
+    display: flex;
+    align-items: center;
+    margin-right: 5px;
+}
+
+.au-sec .icon a {
+    margin: auto;
+    display: inline-block;
+    width: 355px;
+    height: fit-content;
+    border-radius: 30px;
+    display: block;
+}
+
+.au-sec .icon a img {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    margin-top: 5px;
+    display: block;
+    background-color: var(--white);
+    border-radius: 50%;
+    height: 30%;
+    width: 30%;
+}
+
+.au-sec .icon a h2 {
+    color: var(--white) !important;
+}
+
+.au-sec .icon a p {
+    color: var(--white) !important;
+}
+.one, .two, .three, .four, .five, .six {
+    border-radius: 30px;
+    padding: 10px;
+    margin:15px;
+    
+}
+.one {
+    background: linear-gradient(117deg, #ADDDF3, #ADCBF3, #ADF3E6);
+}
+
+.two {
+    background: linear-gradient(117deg, #A1C567, #72C567, #C5BA67);
+}
+
+.three {
+    background: linear-gradient(140deg, #5F97D4, #625FD4, #5FD2D4);
+}
+
+.four {
+    background: linear-gradient(129deg, #EE5640, #EEAD40, #EE4081);
+}
+
+.five {
+    background: linear-gradient(141deg, #EC7C78, #ECB678, #EC78AE);
+}
+
+.six {
+    background-color: var(--primary);
+}
+.gradient-divider {
+    height: 4px;
+    background: linear-gradient(
+        to right,
+        #ADDDF3 0%,
+        #ADDDF3 14.28%,
+        #A1C567 14.28%,
+        #A1C567 28.56%,
+        #5F97D4 28.56%,
+        #5F97D4 42.84%,
+        #EE5640 42.84%,
+        #EE5640 57.12%,
+        #EA814C 57.12%,
+        #EA814C 71.40%,
+        #F2AA47 71.40%,
+        #F2AA47 85.68%,
+        #EC7C78 85.68%,
+        #EC7C78 100%
+    );
+}

@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//BBros.us llc//bvCard.com//EN
+N:Dr Pravin Dinkar Supe 
+EMAIL:pravinsupe@ymail.com
+ORG:Consultant Physician (Diabetes)
+TEL:9405366165
+URL;type=pref:{{WEBSITE}}
+ADR:;Ashokstambh, Nashik. 422002;;
+END:VCARD

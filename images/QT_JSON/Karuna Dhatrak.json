@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Karuna Dhatrak",
+        "tag.profile.date": "20241213T181221",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Karuna Dhatrak",
+                    "field2": "Eye On Universe",
+                    "field3": "9552520007",
+                    "field4": "dhatrakkaruna2000@gmail.com",
+                    "field5": "https:\/\/imaginewebtech.com",
+                    "field6": "Vrudhavan bunglow, Krushna Farm, Manori, Tal -Dindori ,Dist-Nashik ,422004",
+                    "field7": "IT",
+                    "field8": "Devlopers"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Karuna Dhatrak\nEye On Universe\nVrudhavan bunglow, Krushna Farm, Manori, Tal -Dindori ,Dist-Nashik ,422004\n9552520007\ndhatrakkaruna2000@gmail.com\nhttps:\/\/imaginewebtech.com\nDevlopers\nIT\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Karuna Dhatrak\nORG:Eye On Universe\nADR:;;Vrudhavan bunglow, Krushna Farm, Manori, Tal -Dindori ,Dist-Nashik ,422004;;;;;\nTEL:9552520007\nEMAIL:dhatrakkaruna2000@gmail.com\nURL:https:\/\/imaginewebtech.com\nTITLE:Devlopers\nNOTE:IT\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Dhananjay S. More",
+        "tag.profile.date": "20250407T103400",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Dhananjay S. More",
+                    "field2": "Adharsh Engineer",
+                    "field3": "9588442373, 9156562643",
+                    "field4": "adharshacc123@gmail.com, adharsh.engineer23065@gmail.com",
+                    "field5": "https:\/\/adharshengineer.com",
+                    "field6": "Plot No. 10, Survey No. 82, Ambad MIDC (Near by Patil Transport), Nashik-422010, Maharashtra, India",
+                    "field7": "",
+                    "field8": "proprietor"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Dhananjay S. More\nAdharsh Engineer\nPlot No. 10, Survey No. 82, Ambad MIDC (Near by Patil Transport), Nashik-422010, Maharashtra, India\n9588442373, 9156562643\nadharshacc123@gmail.com, adharsh.engineer23065@gmail.com\nhttps:\/\/adharshengineer.com\nproprietor\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Dhananjay S. More\nORG:Adharsh Engineer\nADR:;;Plot No. 10, Survey No. 82, Ambad MIDC (Near by Patil Transport), Nashik-422010, Maharashtra, India;;;;;\nTEL:9588442373, 9156562643\nEMAIL:adharshacc123@gmail.com, adharsh.engineer23065@gmail.com\nURL:https:\/\/adharshengineer.com\nTITLE:proprietor\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

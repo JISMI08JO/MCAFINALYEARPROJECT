@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Rajendra Yeole",
+        "tag.profile.date": "20250417T093319",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Rajendra Yeole",
+                    "field2": "Urja Bags",
+                    "field3": "9730976437",
+                    "field4": "rajendrayeole69@gmail.com",
+                    "field5": "",
+                    "field6": "Row House No 08, Mahalaxmi Row House, Kala Nager, Lane no 02, Dindori Road, Nashik - 422004, Maharashatra, India",
+                    "field7": "",
+                    "field8": "Proprietor"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Rajendra Yeole\nUrja Bags\nRow House No 08, Mahalaxmi Row House, Kala Nager, Lane no 02, Dindori Road, Nashik - 422004, Maharashatra, India\n9730976437\nrajendrayeole69@gmail.com\n\nProprietor\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Rajendra Yeole\nORG:Urja Bags\nADR:;;Row House No 08, Mahalaxmi Row House, Kala Nager, Lane no 02, Dindori Road, Nashik - 422004, Maharashatra, India;;;;;\nTEL:9730976437\nEMAIL:rajendrayeole69@gmail.com\nURL:\nTITLE:Proprietor\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

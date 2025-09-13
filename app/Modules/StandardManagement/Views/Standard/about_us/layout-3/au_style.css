@@ -1,0 +1,8 @@
+#about-us-sec{ 
+    margin-top: 10px;
+    background: var(--primary) !important;
+    position: relative;
+    padding: 20px 0;
+    overflow: hidden;
+    border-radius: 15px;
+}

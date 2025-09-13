@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:Omkar Kulkarni
+N;CHARSET=UTF-8:Omkar Kulkarni;
+UID;CHARSET=UTF-8:UID
+EMAIL;CHARSET=UTF-8;type=WORK,INTERNET:kulkarnipayal06@gmail.com
+TEL;TYPE=CELL:+917218006682
+ADR;CHARSET=UTF-8;TYPE=WORK: Mumbai Naka, Nashik;;
+TITLE;CHARSET=UTF-8:Designer
+ORG;CHARSET=UTF-8:Datamatics
+URL;CHARSET=UTF-8:{{WEBSITE}}
+URL;TYPE=WORK;CHARSET=UTF-8:<?= base_url('standard/' . strtolower(str_replace(' ', '-', 'Datamatics')) . '/' . strtolower(str_replace(' ', '-', 'Datamatics'))) ?>
+REV:2023-05-09T19:31:12.155Z
+End:VCARD

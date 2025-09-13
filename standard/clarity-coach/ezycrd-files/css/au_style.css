@@ -1,0 +1,61 @@
+#about-us-sec {
+    padding: 20px 0;
+    background: var(--light);
+    position: relative;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+#about-us-sec .title-box h3 {
+    color: var(--primary) !important;
+    font-size: 26px;
+    padding-bottom: 0px;
+    margin-bottom: 0;
+}
+
+.au-vision-sec .icon {
+    display: flex;
+    align-items: center;
+}
+
+.au-vision-sec .icon a {
+    margin: auto;
+    display: inline-block;
+    width: 355px;
+    height: fit-content;
+    border-radius: 30px;
+    display: block;
+    background: var(--primary);
+}
+
+.au-vision-sec .icon a.counter-boxes p {
+
+    color: var(--dark) !important;
+}
+
+.au-vision-sec .icon a.counter-boxes {
+    margin: auto;
+    display: inline-block;
+    width: 355px;
+    border-radius: 10px;
+    background: transparent;
+    color: #e31e24;
+    margin-bottom: 1em;
+    border: 1px solid var(--primary);
+}
+
+.au-vision-sec .icon a img {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    margin-top: 5px;
+    display: block;
+}
+
+.au-vision-sec .icon a h2 {
+    color: var(--white) !important;
+}
+
+.au-vision-sec .icon a p {
+    color: var(--white) !important;
+}

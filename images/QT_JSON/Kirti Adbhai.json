@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Kirti Adbhai",
+        "tag.profile.date": "20250417T093229",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Kirti Adbhai",
+                    "field2": "KiNourish",
+                    "field3": "8530372480",
+                    "field4": "info.kinourish@gmail.com",
+                    "field5": "https:\/\/www.kinourish.com",
+                    "field6": "Shop No: 416, Champa Business Square, Dindori Road, Near Raj Sweet, Nashik - 422004, Maharashtra. India",
+                    "field7": "",
+                    "field8": "Clinical Nutritionist"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Kirti Adbhai\nKiNourish\nShop No: 416, Champa Business Square, Dindori Road, Near Raj Sweet, Nashik - 422004, Maharashtra. India\n8530372480\ninfo.kinourish@gmail.com\nhttps:\/\/www.kinourish.com\nClinical Nutritionist\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Kirti Adbhai\nORG:KiNourish\nADR:;;Shop No: 416, Champa Business Square, Dindori Road, Near Raj Sweet, Nashik - 422004, Maharashtra. India;;;;;\nTEL:8530372480\nEMAIL:info.kinourish@gmail.com\nURL:https:\/\/www.kinourish.com\nTITLE:Clinical Nutritionist\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

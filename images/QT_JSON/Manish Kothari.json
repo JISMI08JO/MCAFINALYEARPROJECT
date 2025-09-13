@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Manish Kothari",
+        "tag.profile.date": "20250417T093234",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Manish Kothari",
+                    "field2": "Kothari Associates",
+                    "field3": "9422247911",
+                    "field4": "mmkotharister@gmail.com",
+                    "field5": "https:\/\/www.kothariassociate.com\/",
+                    "field6": "Plot No. D-5, MIDC, Satpur, Nashik - 422007, Maharashtra, India",
+                    "field7": "",
+                    "field8": "D.M.E., A.D.I.S., B.E. (Mech)"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Manish Kothari\nKothari Associates\nPlot No. D-5, MIDC, Satpur, Nashik - 422007, Maharashtra, India\n9422247911\nmmkotharister@gmail.com\nhttps:\/\/www.kothariassociate.com\/\nD.M.E., A.D.I.S., B.E. (Mech)\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Manish Kothari\nORG:Kothari Associates\nADR:;;Plot No. D-5, MIDC, Satpur, Nashik - 422007, Maharashtra, India;;;;;\nTEL:9422247911\nEMAIL:mmkotharister@gmail.com\nURL:https:\/\/www.kothariassociate.com\/\nTITLE:D.M.E., A.D.I.S., B.E. (Mech)\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Onkar Jadhav",
+        "tag.profile.date": "20250407T104026",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Onkar Jadhav",
+                    "field2": "Genius Chess Academy",
+                    "field3": "9272103185",
+                    "field4": "onkar7191@gmail.com",
+                    "field5": "http:\/\/www.geniuschessacademy.com\/",
+                    "field6": "Canada Cornar, Nashik - 422005, Maharashtra, India",
+                    "field7": "",
+                    "field8": "Founder Director "
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Onkar Jadhav\nGenius Chess Academy\nCanada Cornar, Nashik - 422005, Maharashtra, India\n9272103185\nonkar7191@gmail.com\nhttp:\/\/www.geniuschessacademy.com\/\nFounder Director \n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Onkar Jadhav\nORG:Genius Chess Academy\nADR:;;Canada Cornar, Nashik - 422005, Maharashtra, India;;;;;\nTEL:9272103185\nEMAIL:onkar7191@gmail.com\nURL:http:\/\/www.geniuschessacademy.com\/\nTITLE:Founder Director \nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

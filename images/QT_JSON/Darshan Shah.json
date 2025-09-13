@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Darshan Shah",
+        "tag.profile.date": "20250503T021443",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Darshan Shah",
+                    "field2": "Modern Metal Industries",
+                    "field3": "7843000981",
+                    "field4": "satvikamcookware@gmail.com",
+                    "field5": "https:\/\/www.satvikamcookware.com",
+                    "field6": "Modern Metal Industries, Plot No B - 57, NICE MIDC, Satpur, Nashik - 422007, Maharashtra, India",
+                    "field7": "",
+                    "field8": "Owner"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Darshan Shah\nModern Metal Industries\nModern Metal Industries, Plot No B - 57, NICE MIDC, Satpur, Nashik - 422007, Maharashtra, India\n7843000981\nsatvikamcookware@gmail.com\nhttps:\/\/www.satvikamcookware.com\nOwner\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Darshan Shah\nORG:Modern Metal Industries\nADR:;;Modern Metal Industries, Plot No B - 57, NICE MIDC, Satpur, Nashik - 422007, Maharashtra, India;;;;;\nTEL:7843000981\nEMAIL:satvikamcookware@gmail.com\nURL:https:\/\/www.satvikamcookware.com\nTITLE:Owner\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

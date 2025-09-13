@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:gc
+N;CHARSET=UTF-8:gc;
+UID;CHARSET=UTF-8:UID
+EMAIL;CHARSET=UTF-8;type=WORK,INTERNET:karudhatak1012@gmail.com
+TEL;TYPE=CELL:+911234567890
+ADR;CHARSET=UTF-8;TYPE=WORK:Panchavati,Nashik;;
+TITLE;CHARSET=UTF-8:Director
+ORG;CHARSET=UTF-8:gc industries
+URL;CHARSET=UTF-8:{{WEBSITE}}
+URL;TYPE=WORK;CHARSET=UTF-8:<?= base_url('standard/' . strtolower(str_replace(' ', '-', 'gc industries')) . '/' . strtolower(str_replace(' ', '-', 'gc industries'))) ?>
+REV:2023-05-09T19:31:12.155Z
+End:VCARD

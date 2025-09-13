@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Dr. Sagar Patole",
+        "tag.profile.date": "20250318T063331",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Dr. Sagar Patole",
+                    "field2": "Omkar Physically Handicap Rehabilitation Center",
+                    "field3": "+919764458586",
+                    "field4": "Ophrc.clinic@gmail.com",
+                    "field5": "",
+                    "field6": "Omkar nagar, Peth road, Nashik",
+                    "field7": "",
+                    "field8": "Consultant Prosthetist & Orthotist Proprietor, BPO(Mumbai), RCI RG No. A13448 "
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Dr. Sagar Patole\nOmkar Physically Handicap Rehabilitation Center\nOmkar nagar, Peth road, Nashik\n+919764458586\nOphrc.clinic@gmail.com\n\nConsultant Prosthetist & Orthotist Proprietor, BPO(Mumbai), RCI RG No. A13448 \n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Dr. Sagar Patole\nORG:Omkar Physically Handicap Rehabilitation Center\nADR:;;Omkar nagar, Peth road, Nashik;;;;;\nTEL:+919764458586\nEMAIL:Ophrc.clinic@gmail.com\nURL:\nTITLE:Consultant Prosthetist & Orthotist Proprietor, BPO(Mumbai), RCI RG No. A13448 \nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

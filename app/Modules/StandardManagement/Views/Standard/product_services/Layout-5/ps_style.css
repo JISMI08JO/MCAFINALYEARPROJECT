@@ -1,0 +1,14 @@
+#product-services-sec{ 
+    padding: 20px 0;
+    background: var(--primary) url(../images/ps_layout_5/my-expertise-bg.png);
+}
+#product-services-sec .title-box h3 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    padding-bottom: 0px;
+    margin-bottom: 0;
+}
+.service-item1 .bg-icon1{
+    width:42px;
+}

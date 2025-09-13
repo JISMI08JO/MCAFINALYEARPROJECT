@@ -1,0 +1,36 @@
+#about-us-sec .blue-text {
+    color: #2e3142;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 21px;
+    letter-spacing: 0.15px;
+
+}
+.about-card-sec{
+    color: #ffffff;
+    position: relative;
+    margin-top: 15px;
+    overflow: hidden;
+    background-color: #24251F;
+}
+h2 {
+    color: var(--tertiary);
+    font-family: "Montserrat Alternates", sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 22px; /* 110% */
+    letter-spacing: 0.15px;
+}
+#about-list-services ul li::marker {
+    content: "▶";
+}
+#about-title{
+    color: var(--tertiary);
+}
+ol,
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}

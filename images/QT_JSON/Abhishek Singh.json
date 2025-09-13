@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Abhishek Singh",
+        "tag.profile.date": "20250407T103647",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Abhishek Singh",
+                    "field2": "Nidimo International",
+                    "field3": "+91-9834743366",
+                    "field4": "abhishek.singh@nidimointernational.com",
+                    "field5": "http:\/\/www.nidimointernational.com",
+                    "field6": "Office No.27, 3rd Floor, Business Bay, Shri Hari Kute Marg, Mumbai Naka, Matoshree Nagar, Nashik - 422 001, Maharashtra, India",
+                    "field7": "",
+                    "field8": "Director Sales and Marketing"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Abhishek Singh\nNidimo International\nOffice No.27, 3rd Floor, Business Bay, Shri Hari Kute Marg, Mumbai Naka, Matoshree Nagar, Nashik - 422 001, Maharashtra, India\n+91-9834743366\nabhishek.singh@nidimointernational.com\nhttp:\/\/www.nidimointernational.com\nDirector Sales and Marketing\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Abhishek Singh\nORG:Nidimo International\nADR:;;Office No.27, 3rd Floor, Business Bay, Shri Hari Kute Marg, Mumbai Naka, Matoshree Nagar, Nashik - 422 001, Maharashtra, India;;;;;\nTEL:+91-9834743366\nEMAIL:abhishek.singh@nidimointernational.com\nURL:http:\/\/www.nidimointernational.com\nTITLE:Director Sales and Marketing\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]
