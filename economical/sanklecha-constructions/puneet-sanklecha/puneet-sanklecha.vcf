@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:Puneet Sanklecha
+N;CHARSET=UTF-8:Puneet Sanklecha;
+UID;CHARSET=UTF-8:UID
+EMAIL;CHARSET=UTF-8;type=WORK,INTERNET:puneet@sanklecha.in
+TEL;TYPE=CELL:+919822571710
+ADR;CHARSET=UTF-8;TYPE=WORK:Mumbai Naka, Matoshree Nagar, Nashik,;;
+TITLE;CHARSET=UTF-8:Director
+ORG;CHARSET=UTF-8:Sanklecha Constructions
+URL;CHARSET=UTF-8:{{WEBSITE}}
+URL;TYPE=WORK;CHARSET=UTF-8:<?= base_url('standard/' . strtolower(str_replace(' ', '-', 'Sanklecha Constructions')) . '/' . strtolower(str_replace(' ', '-', 'Sanklecha Constructions'))) ?>
+REV:2023-05-09T19:31:12.155Z
+End:VCARD

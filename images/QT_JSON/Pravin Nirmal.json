@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Pravin Nirmal",
+        "tag.profile.date": "20250411T051326",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Pravin Nirmal",
+                    "field2": "Redlab Pathology Laboratory ",
+                    "field3": "9545709788",
+                    "field4": "redlab2306@gmail.com",
+                    "field5": "https:\/\/redlabpathology.com\/",
+                    "field6": "Redlab, Prashant nagar, Nashik - 422010, Maharastra, India",
+                    "field7": "",
+                    "field8": "Owner"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Pravin Nirmal\nRedlab Pathology Laboratory \nRedlab, Prashant nagar, Nashik - 422010, Maharastra, India\n9545709788\nredlab2306@gmail.com\nhttps:\/\/redlabpathology.com\/\nOwner\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Pravin Nirmal\nORG:Redlab Pathology Laboratory \nADR:;;Redlab, Prashant nagar, Nashik - 422010, Maharastra, India;;;;;\nTEL:9545709788\nEMAIL:redlab2306@gmail.com\nURL:https:\/\/redlabpathology.com\/\nTITLE:Owner\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

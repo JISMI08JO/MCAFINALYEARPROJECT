@@ -1,0 +1,1 @@
+2024-09-20 11:36:12: imagepng(D:\Wampp\www\ci4-sample\writable\uploads/qrcodes/123_qrcode.png): Failed to open stream: No such file or directory

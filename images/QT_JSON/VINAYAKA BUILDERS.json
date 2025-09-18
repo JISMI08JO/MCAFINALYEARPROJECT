@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "VINAYAKA BUILDERS",
+        "tag.profile.date": "20250608T103129",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "VINAYAKA BUILDERS",
+                    "field2": "VINAYAKA BUILDERS",
+                    "field3": "8007282828",
+                    "field4": "GAJANANBUILDERS94@GMAIL.COM",
+                    "field5": "",
+                    "field6": "Trimbak Road, Nashik ",
+                    "field7": "",
+                    "field8": "DIRECTOR "
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "VINAYAKA BUILDERS\nVINAYAKA BUILDERS\nTrimbak Road, Nashik \n8007282828\nGAJANANBUILDERS94@GMAIL.COM\n\nDIRECTOR \n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:VINAYAKA BUILDERS\nORG:VINAYAKA BUILDERS\nADR:;;Trimbak Road, Nashik ;;;;;\nTEL:8007282828\nEMAIL:GAJANANBUILDERS94@GMAIL.COM\nURL:\nTITLE:DIRECTOR \nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

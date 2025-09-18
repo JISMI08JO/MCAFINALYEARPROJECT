@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Srikanth Reddy Bagayath",
+        "tag.profile.date": "20250407T103451",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Srikanth Reddy Bagayath",
+                    "field2": "Ly 10 Hotels Pvt. Ltd.",
+                    "field3": "9849649666",
+                    "field4": "10biryanis2022@gmail.com",
+                    "field5": "",
+                    "field6": "8-2-293\/82\/A\/70\/401, Jublee Hills Checkpost, Pillar No 1590&1591, Hyderabad - 500033, Telangana, India",
+                    "field7": "",
+                    "field8": "Founder"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Srikanth Reddy Bagayath\nLy 10 Hotels Pvt. Ltd.\n8-2-293\/82\/A\/70\/401, Jublee Hills Checkpost, Pillar No 1590&1591, Hyderabad - 500033, Telangana, India\n9849649666\n10biryanis2022@gmail.com\n\nFounder\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Srikanth Reddy Bagayath\nORG:Ly 10 Hotels Pvt. Ltd.\nADR:;;8-2-293\/82\/A\/70\/401, Jublee Hills Checkpost, Pillar No 1590&1591, Hyderabad - 500033, Telangana, India;;;;;\nTEL:9849649666\nEMAIL:10biryanis2022@gmail.com\nURL:\nTITLE:Founder\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

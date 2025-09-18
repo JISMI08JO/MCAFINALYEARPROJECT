@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Rutuja Suryawanshi",
+        "tag.profile.date": "20250407T103552",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Rutuja Suryawanshi",
+                    "field2": "Matoshri Holiday Planner",
+                    "field3": "8624991842",
+                    "field4": "matoshriholidayplanner@gmail.com",
+                    "field5": "",
+                    "field6": "23, Below Railway Reservation Office, Palika Bazar, Opp HDFC House, Sharanpur Rd, Canada Corner, Nashik - 422002, Maharashtra, India",
+                    "field7": "",
+                    "field8": "Proprietor"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Rutuja Suryawanshi\nMatoshri Holiday Planner\n23, Below Railway Reservation Office, Palika Bazar, Opp HDFC House, Sharanpur Rd, Canada Corner, Nashik - 422002, Maharashtra, India\n8624991842\nmatoshriholidayplanner@gmail.com\n\nProprietor\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Rutuja Suryawanshi\nORG:Matoshri Holiday Planner\nADR:;;23, Below Railway Reservation Office, Palika Bazar, Opp HDFC House, Sharanpur Rd, Canada Corner, Nashik - 422002, Maharashtra, India;;;;;\nTEL:8624991842\nEMAIL:matoshriholidayplanner@gmail.com\nURL:\nTITLE:Proprietor\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

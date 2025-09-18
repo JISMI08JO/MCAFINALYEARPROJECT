@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "kirti k",
+        "tag.profile.date": "20241228T123813",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "kirti k",
+                    "field2": "kirtik",
+                    "field3": "7218006682",
+                    "field4": "kirti.keswani2001@gmail.com",
+                    "field5": "https:\/\/www.abc.com",
+                    "field6": "flat no 7 , jai mata di society opp seva kunj panchavati, nashik",
+                    "field7": "IT",
+                    "field8": "Web Developer"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "kirti k\nkirtik\nflat no 7 , jai mata di society opp seva kunj panchavati, nashik\n7218006682\nkirti.keswani2001@gmail.com\nhttps:\/\/www.abc.com\nWeb Developer\nIT\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:kirti k\nORG:kirtik\nADR:;;flat no 7 , jai mata di society opp seva kunj panchavati, nashik;;;;;\nTEL:7218006682\nEMAIL:kirti.keswani2001@gmail.com\nURL:https:\/\/www.abc.com\nTITLE:Web Developer\nNOTE:IT\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

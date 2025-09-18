@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Kiran Kashid",
+        "tag.profile.date": "20250320T112318",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Kiran Kashid",
+                    "field2": "Kiran Audio and Acoustics",
+                    "field3": "9823240307",
+                    "field4": "kiranaudioacoustic@gmail.com",
+                    "field5": "",
+                    "field6": "Plot No. 13, Next to Kuber Swami Petrol Pump, Near Papayas Nursery, Trimbak Road, Nashik. ",
+                    "field7": "",
+                    "field8": "Director"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Kiran Kashid\nKiran Audio and Acoustics\nPlot No. 13, Next to Kuber Swami Petrol Pump, Near Papayas Nursery, Trimbak Road, Nashik. \n9823240307\nkiranaudioacoustic@gmail.com\n\nDirector\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Kiran Kashid\nORG:Kiran Audio and Acoustics\nADR:;;Plot No. 13, Next to Kuber Swami Petrol Pump, Near Papayas Nursery, Trimbak Road, Nashik. ;;;;;\nTEL:9823240307\nEMAIL:kiranaudioacoustic@gmail.com\nURL:\nTITLE:Director\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

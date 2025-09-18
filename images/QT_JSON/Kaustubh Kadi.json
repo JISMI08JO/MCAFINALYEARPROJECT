@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Kaustubh Kadi",
+        "tag.profile.date": "20250503T075054",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Kaustubh Kadi",
+                    "field2": "Ultron Industry",
+                    "field3": "8087377077",
+                    "field4": "ultronindustry@gmail.com",
+                    "field5": "https:\/\/www.ezycrd.com\/ultron-industry\/kaustubh-ka",
+                    "field6": "Plot No. 53, Shinde MIDC, Behind Liberty Oil Factory, Nashik Pune road, Nashik - 422102, Maharashtra, India",
+                    "field7": "Manufacturers",
+                    "field8": "Director"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Kaustubh Kadi\nUltron Industry\nPlot No. 53, Shinde MIDC, Behind Liberty Oil Factory, Nashik Pune road, Nashik - 422102, Maharashtra, India\n8087377077\nultronindustry@gmail.com\nhttps:\/\/www.ezycrd.com\/ultron-industry\/kaustubh-ka\nDirector\nManufacturers\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Kaustubh Kadi\nORG:Ultron Industry\nADR:;;Plot No. 53, Shinde MIDC, Behind Liberty Oil Factory, Nashik Pune road, Nashik - 422102, Maharashtra, India;;;;;\nTEL:8087377077\nEMAIL:ultronindustry@gmail.com\nURL:https:\/\/www.ezycrd.com\/ultron-industry\/kaustubh-ka\nTITLE:Director\nNOTE:Manufacturers\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

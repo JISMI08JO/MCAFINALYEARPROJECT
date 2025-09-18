@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Pooja S",
+        "tag.profile.date": "20241231T095640",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Pooja S",
+                    "field2": "PS INdustries",
+                    "field3": "9156926076",
+                    "field4": "poojasonawane755@gmail.com",
+                    "field5": "www.eou.com",
+                    "field6": "Panchavati,Nashik",
+                    "field7": "IT",
+                    "field8": "Director"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Pooja S\nPS INdustries\nPanchavati,Nashik\n9156926076\npoojasonawane755@gmail.com\nwww.eou.com\nDirector\nIT\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Pooja S\nORG:PS INdustries\nADR:;;Panchavati,Nashik;;;;;\nTEL:9156926076\nEMAIL:poojasonawane755@gmail.com\nURL:www.eou.com\nTITLE:Director\nNOTE:IT\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=UTF-8:kirti Keswani 
+N;CHARSET=UTF-8:kirti Keswani ;
+UID;CHARSET=UTF-8:UID
+EMAIL;CHARSET=UTF-8;type=WORK,INTERNET:kirti.keswani2001@gmail.com
+TEL;TYPE=CELL:+911234567890
+ADR;CHARSET=UTF-8;TYPE=WORK:jai mata di society, opp seve kunj,gangapur road,Nashik;;
+TITLE;CHARSET=UTF-8:Director
+ORG;CHARSET=UTF-8:xyz
+URL;CHARSET=UTF-8:www.eou.com
+URL;TYPE=WORK;CHARSET=UTF-8:<?= base_url('standard/' . strtolower(str_replace(' ', '-', 'xyz')) . '/' . strtolower(str_replace(' ', '-', 'xyz'))) ?>
+REV:2023-05-09T19:31:12.155Z
+End:VCARD

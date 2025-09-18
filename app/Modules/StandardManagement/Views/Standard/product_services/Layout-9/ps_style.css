@@ -1,0 +1,45 @@
+#product-services-sec {
+    padding: 20px 0;
+    background: var(--light);
+    color: var(--secondary);
+}
+
+#product-services-sec .title-box h3 {
+    color: var(--white);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    padding-bottom: 0px;
+    margin-bottom: 0;
+}
+
+#product-services-sec img.rotate {
+    top: 20%;
+}
+
+.service-bg {
+    background-color: var(--secondary);
+    width: fit-content;
+    border-radius: 15px;
+    display: inline-block;
+    padding: 5px 20px;
+    color: var(--white);
+}
+
+#product-services-sec img.rotate {
+    top: 20%;
+}
+
+.rotate {
+    transform: rotate(180deg);
+}
+
+.ps-part {
+    background: var(--primary);
+    padding: 20px;
+}
+
+.ps-part h6 {
+    text-align: center;
+    color: var(--white);
+}

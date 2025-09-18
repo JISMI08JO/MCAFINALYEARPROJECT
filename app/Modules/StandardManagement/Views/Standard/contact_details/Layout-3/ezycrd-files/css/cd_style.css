@@ -1,0 +1,574 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Montaga&display=swap");
+
+:root {
+    --primary: {{MAIN_COLOR}};
+    --secondary: {{SECOND_COLOR}};
+    --light: #ff3b43;
+    --dark: #212529;
+    --black: #000000;
+    --background :#2e2661;
+    --white : #ffffff;
+}
+
+body {
+    font-family: "Montaga", serif;
+    font-size: 15px;
+    line-height: 160%;
+    letter-spacing: 0;
+    background: url(../images/extra/counterbg.png) center center no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    box-sizing: border-box;
+    margin: auto;
+    box-sizing: border-box;
+    display: block;
+}
+
+#business-card {
+    max-width: 400px;
+    padding: 10px 10px 0px 10px;
+    margin: auto;
+    display: block;
+}
+
+.main-card-sec {
+    position: relative;
+    background: var(--primary);
+    padding: 20px 0;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+/* Contact Details section start */
+img.logo-shape {
+    width: 113%;
+    position: relative;
+    left: -15px;
+    right: 9px;
+    top: -6px;
+}
+
+#contact-sec .logo-image {
+    width: 150px;
+    height: auto;
+    margin: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 350px) {
+    #contact-sec .logo-image {
+        width: 150px;
+    }
+}
+
+#contact-sec #profile-photo {
+    background-image: url(../images/profile-bg.svg) !important;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+@media (min-width: 400px) {
+    #contact-sec #profile-photo {
+        padding-top: 0px;
+    }
+}
+
+#contact-sec .profile-photo-image {
+    width: 120px;
+    height: 120px;
+    padding: 0px;
+    border: 3px solid var(--black);
+    border-radius: 50%;
+    margin: auto;
+    display: block;
+}
+
+@media (max-width: 400px) {
+    #contact-sec .profile-photo-image {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+#contact-sec #content-box-sec .profile-name {
+    font-family: "Merriweather", serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 20px;
+    color: var(--secondary);
+    margin-top: 10px;
+}
+
+@media (max-width: 400px) {
+    #contact-sec #content-box-sec .profile-name {
+        font-size: 18px;
+        font-weight: 700;
+    }
+}
+
+#contact-sec .designation p {
+    font-family: "Montaga", serif;
+    color: var(--black);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 23px;
+}
+
+.address-content {
+    overflow: hidden;
+    width: calc(100% - 4em);
+}
+
+.contact-details-sec {
+    margin: 20px 0px 20px 0px;
+    position: relative;
+    z-index: 10;
+}
+
+.contact-details-sec .left-icon-bg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    background: var(--background);
+    width: 50px;
+    height: 100%;
+    z-index: 1;
+}
+
+.contact-details-sec .contact-details-with-icon {
+    align-items: center;
+    color: rgba(34, 32, 32, 0.8705882353);
+    margin-bottom: 10px;
+    margin-left: 10px;
+    overflow: hidden;
+    position: relative;
+    z-index: 10;
+}
+
+.contact-details-sec .contact-details-with-icon .icon {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    float: left;
+    margin-right: 15px;
+    background: var(--black);
+    border-radius: 50px;
+}
+
+.contact-details-sec .contact-details-with-icon .icon img {
+    width: 20px;
+}
+
+.contact-details-sec .contact-details-with-icon .icon .phone {
+    width: 15px;
+}
+
+.contact-details-sec .contact-details-with-icon .icon a {
+    margin: auto;
+    display: block;
+}
+
+.contact-details-sec .contact-details-with-icon .content a {
+    color: rgba(34, 32, 32, 0.8705882353);
+    font-size: 15px;
+    text-decoration: none;
+    margin-bottom: 0;
+    font-weight: 400;
+    line-height: 150%;
+}
+
+@media (max-width: 400px) {
+    .contact-details-sec .contact-details-with-icon .content a {
+        font-size: 15px;
+    }
+}
+
+.contact-details-sec .contact-details-with-icon .content .ellipses {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    margin-bottom: 0px;
+    width: calc(100% - 5em);
+    margin-bottom: 0;
+}
+/* Contact Details section end */
+/* Connect Now section start */
+img.about-logo {
+    width: 50px;
+    margin: auto;
+    display: block;
+}
+
+#connect-sec {
+    z-index: 9999;
+    -webkit-backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
+    position: relative;
+    background: var(--primary);
+    padding: 20px 0;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+#connect-sec a.btns {
+    font-weight: 500;
+    font-size: 18px;
+    margin: auto !important;
+    display: block !important;
+    line-height: 21px;
+    color: var(--black);
+    text-decoration: none;
+    margin: 5px 10px;
+    text-align: center;
+    text-align: center;
+    display: inline-table;
+    font-weight: 500;
+}
+
+@media (min-width: 400px) {
+    #connect-sec a.btns {
+        font-size: 15px;
+    }
+}
+
+#connect-sec #connect-links ul {
+    text-align: center;
+}
+
+#connect-sec #connect-links ul li {
+    display: inline-block;
+    padding: 10px 10px;
+    margin: 5px;
+    border-radius: 0;
+    color: var(--light);
+    list-style: none;
+    width: 49%;
+    background: transparent;
+    border: 1px solid var(--light);
+    margin: 10px 0;
+    border-radius: 30px;
+}
+
+#connect-sec #connect-links ul li:last-child {
+    width: 100%;
+}
+
+@media (max-width: 376px) {
+    #connect-sec #connect-links ul li {
+        width: 100%;
+    }
+}
+
+#connect-sec #connect-links ul li a {
+    text-decoration: none;
+    color: var(--black) !important;
+    display: block;
+    text-align: left;
+}
+
+#connect-sec #connect-links ul li a img {
+    display: block;
+    display: inline-block;
+    width: auto;
+    height: 21px;
+    font-size: 15px;
+}
+
+#connect-sec #connect-links ul li a img.share-img {
+    border: none;
+}
+
+#connect-sec #connect-links ul li a span {
+    display: inline-block;
+}
+
+#connect-sec #connect-links ul li a.addtocontactbtns {
+    display: inline-block;
+    color: var(--white);
+    font-size: 15px;
+    width: 100% !important;
+    font-family: "Merriweather", serif;
+    font-weight: 500;
+}
+
+#connect-sec #connect-links ul li a.addtocontactbtns:hover {
+    background: transparent;
+}
+
+#connect-sec #connect-links ul li a.addtocontactbtns:hover {
+    background: transparent;
+}
+
+#connect-sec #connect-links ul li {
+    display: inline-block;
+    padding: 10px 10px;
+    margin: 5px;
+    border-radius: 0;
+    color: var(--light);
+    list-style: none;
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--light);
+    margin: 10px 0;
+    border-radius: 30px;
+}
+
+#connect-sec #connect-links ul li:last-child {
+    width: 100%;
+    align-items: left;
+}
+
+ol,
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+/* Connect Now section ends */
+/* Downloads section Starts here */
+section#download-sec {
+    padding: 15px;
+    z-index: 999;
+    -webkit-backdrop-filter: blur(50px);
+    backdrop-filter: blur(50px);
+    position: relative;
+    background: var(--primary) !important;
+    color: var(--primary) !important;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 25px;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+h2 {
+    color: var(--dark);
+    text-align: center;
+    font-family: "Merriweather", serif;
+    line-height: 150%;
+    margin-bottom: 0px;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.download-brochure {
+    background-color: var(--light);
+    border: none;
+    color: var(--white);
+    padding: 8px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 353px;
+    border-radius: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+/* Downloads  section ends here */
+/* Social media links section starts here */
+#social-link {
+    padding: 12px 0;
+    position: relative;
+    background: var(--primary);
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 999;
+}
+
+.social-link div {
+    margin-top: 10px;
+    width: 35px;
+    height: 35px;
+    margin: 15px auto;
+    display: block;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.social-link img {
+    width: 50px !important;
+    position: relative;
+    z-index: 10;
+    border-radius: 50%;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.social-link-box-sec {
+    width: 90%;
+    padding: 10px;
+    margin: 0 auto;
+    font-size: 15px !important;
+}
+/* Social media links section ends here */
+/* By ezycrd section links  starts here */
+#ezycrd-link {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+#ezycrd-link .transprent-btns {
+    padding: 3px 20px;
+    font-size: 12px;
+    font-weight: 500;
+    background: transparent;
+    border: 0;
+    color: var(--dark) !important;
+    outline: 0;
+    transition: all ease-in-out;
+}
+/* By ezycrd section links ends here */
+/* footer starts here */
+.footer-box-sec {
+    background-color:var(--primary);
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    z-index: 9999;
+    margin-top: 10px;
+}
+
+.footer-box-sec #business-card {
+    padding: 0;
+    position: relative;
+    margin-bottom: 0px;
+}
+
+@media (min-width: 600px) {
+    .footer-box-sec #business-card {
+        max-width: 600px !important;
+        overflow: hidden;
+    }
+}
+
+.footer-box-sec #business-card .main-card-sec {
+    overflow: hidden !important;
+}
+
+.footer-box-sec .main-card-sec {
+    position: relative;
+    background: var(--primary) !important;
+    padding: 0;
+    margin-top: 0px;
+    overflow: hidden;
+}
+
+@media (min-width: 331px) and (max-width: 400px) {
+    .footer-box-sec .main-card-sec .nav {
+        margin: 0px 10px;
+    }
+}
+
+.footer-box-sec .nav {
+    flex-wrap: nowrap !important;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+
+.footer-box-sec .main-card-sec .nav {
+    display: flex;
+    align-items: end;
+    margin: 0px auto !important;
+    display: flex;
+    align-items: end;
+    max-width: 400px;
+    justify-content: center;
+}
+
+@media (min-width: 600px) {
+    .footer-box-sec .nav {
+        flex-wrap: nowrap !important;
+        overflow-x: hidden;
+        overflow-y: hidden;
+    }
+}
+
+.footer-box-sec .main-card-sec .nav li a {
+    color: var(--dark) !important;
+    font-size: 13px;
+    width: -moz-max-content;
+    width: fit-content;
+    font-weight: 400;
+    padding: 0.5rem 15px;
+    margin: 10px 6px;
+    background: var(--white);
+}
+
+.footer-box-sec .main-card-sec .nav li a img {
+    margin: auto;
+    height: auto;
+    width: 22px;
+    -o-object-fit: contain;
+    object-fit: contain;
+}
+/* footer css ends here */
+/* share css starts */
+.share {
+    max-width: 45px;
+    width: 100%;
+    overflow: hidden;
+    position: fixed;
+    bottom: 15%;
+    right: 4%;
+    background:var(--white);
+    border-radius: 20px;
+    box-shadow: 0px 0px 16px 7px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    height: 47px;
+    z-index: 999999 !important;
+}
+
+.share .share__header {
+    padding: 10px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.share .share__header .plus {
+    display: inline-block;
+    padding: 0px;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.share .share__content {
+    padding: 0px 5px;
+}
+
+.share .share__content .item {
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    transform: translateX(-150%);
+}
+
+.share .share__content .item.reveal {
+    transition-delay: 0.5s;
+    transition: transform 0.3s ease;
+    transform: translateX(0);
+}
+/* share ends here  */

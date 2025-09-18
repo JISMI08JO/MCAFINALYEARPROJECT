@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Vishal Vispute",
+        "tag.profile.date": "20250131T105503",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Vishal Vispute",
+                    "field2": "Vispute Hydraulic",
+                    "field3": "9422792896",
+                    "field4": "accounts@visputahydraclie.com",
+                    "field5": "",
+                    "field6": "G-47, Behind Sanjay Soya, MIDC, Avdhan, Dhule - 424001, Maharashtra, India",
+                    "field7": "",
+                    "field8": "Owner"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Vishal Vispute\nVispute Hydraulic\nG-47, Behind Sanjay Soya, MIDC, Avdhan, Dhule - 424001, Maharashtra, India\n9422792896\naccounts@visputahydraclie.com\n\nOwner\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Vishal Vispute\nORG:Vispute Hydraulic\nADR:;;G-47, Behind Sanjay Soya, MIDC, Avdhan, Dhule - 424001, Maharashtra, India;;;;;\nTEL:9422792896\nEMAIL:accounts@visputahydraclie.com\nURL:\nTITLE:Owner\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

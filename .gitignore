@@ -1,0 +1,6 @@
+writable/logs/
+images/*.zip
+node_modules/
+vendor/
+.env
+*.log

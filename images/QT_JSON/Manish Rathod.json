@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Manish Rathod",
+        "tag.profile.date": "20250606T191642",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Manish Rathod",
+                    "field2": "Khodiyar Marble",
+                    "field3": "9960663339",
+                    "field4": "khodiyar.marble@gmail.com",
+                    "field5": "",
+                    "field6": "Godavari Industrial Estate, \u2028Plot No. 15\/16, Near Tigrania Factory Off. New Mumbai-Agra Road, \u2028Nasik - 422011, Maharashtra, India",
+                    "field7": "",
+                    "field8": "Directors"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Manish Rathod\nKhodiyar Marble\nGodavari Industrial Estate, \u2028Plot No. 15\/16, Near Tigrania Factory Off. New Mumbai-Agra Road, \u2028Nasik - 422011, Maharashtra, India\n9960663339\nkhodiyar.marble@gmail.com\n\nDirectors\n\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Manish Rathod\nORG:Khodiyar Marble\nADR:;;Godavari Industrial Estate, \u2028Plot No. 15\/16, Near Tigrania Factory Off. New Mumbai-Agra Road, \u2028Nasik - 422011, Maharashtra, India;;;;;\nTEL:9960663339\nEMAIL:khodiyar.marble@gmail.com\nURL:\nTITLE:Directors\nNOTE:\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

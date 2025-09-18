@@ -1,0 +1,16 @@
+#about-us-sec {
+    padding: 20px 0;
+    background: white;
+    position: relative;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+#about-us-sec .title-box h3 {
+    color: var(--secondary) !important;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    padding-bottom: 0px;
+    margin-bottom: 0;
+}

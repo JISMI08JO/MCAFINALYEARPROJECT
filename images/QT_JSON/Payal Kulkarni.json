@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "Payal Kulkarni",
+        "tag.profile.date": "20241223T062028",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "Payal Kulkarni",
+                    "field2": "Eye on universe",
+                    "field3": "7218006682",
+                    "field4": "kulkarnipayal06@gmail.com",
+                    "field5": "https:\/\/ezycrd.com\/",
+                    "field6": "Shakuntala Heights,Janak Nagari , Nashik",
+                    "field7": "IT",
+                    "field8": "Php Developer"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "Payal Kulkarni\nEye on universe\nShakuntala Heights,Janak Nagari , Nashik\n7218006682\nkulkarnipayal06@gmail.com\nhttps:\/\/ezycrd.com\/\nPhp Developer\nIT\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:Payal Kulkarni\nORG:Eye on universe\nADR:;;Shakuntala Heights,Janak Nagari , Nashik;;;;;\nTEL:7218006682\nEMAIL:kulkarnipayal06@gmail.com\nURL:https:\/\/ezycrd.com\/\nTITLE:Php Developer\nNOTE:IT\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]

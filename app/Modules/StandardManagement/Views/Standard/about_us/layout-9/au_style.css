@@ -1,0 +1,27 @@
+#about-us-sec {
+    background-color: var(--primary);
+}
+
+.b-line-3 {
+    background: var(--primary);
+    height: 5px;
+}
+
+.b-line-4 {
+    background: var(--secondary);
+    height: 7px;
+}
+
+.listitem {
+    margin: 10px;
+    color: var(--dark);
+}
+
+.listitem-icon {
+    float: left;
+    position: relative;
+    z-index: 1;
+    margin-right: 5px;
+    font-size: 20px;
+    color: var(--white);
+}

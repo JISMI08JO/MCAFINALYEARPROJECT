@@ -1,0 +1,45 @@
+#about-us-sec {
+    padding: 20px 0;
+    background: var(--light);
+}
+
+#about-us-sec .title-box h3 {
+    color: var(--primary) !important;
+    font-weight: 700;
+    font-size: 27px;
+    line-height: 150%;
+    padding-bottom: 0px;
+    margin-bottom: 0;
+}
+
+.au-sec .icon {
+    display: flex;
+    align-items: center;
+    margin-right: 5px;
+}
+
+.au-sec .icon a {
+    margin: auto;
+    display: inline-block;
+    width: 355px;
+    height: fit-content;
+    border-radius: 30px;
+    display: block;
+    background: var(--primary);
+}
+
+.au-sec .icon a img {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    margin-top: 5px;
+    display: block;
+}
+
+.au-sec .icon a h2 {
+    color: var(--white) !important;
+}
+
+.au-sec .icon a p {
+    color: var(--white) !important;
+}

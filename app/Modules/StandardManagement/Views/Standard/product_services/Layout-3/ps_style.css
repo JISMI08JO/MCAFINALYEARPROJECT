@@ -1,0 +1,15 @@
+#product-services-sec{ 
+    padding: 20px 0;
+    background: var(--primary) url(../images/my-expertise-bg.png);
+    position: relative;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+  }
+  #product-services-sec .title-box h3 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    padding-bottom: 0px;
+    margin-bottom: 0;
+  }

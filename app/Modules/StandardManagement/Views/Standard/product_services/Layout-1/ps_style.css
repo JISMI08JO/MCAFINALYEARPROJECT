@@ -1,0 +1,82 @@
+#product-services-sec {
+    background: var(--primary);
+  }
+  #product-services-sec a {
+    text-decoration: none !important;
+    outline: none !important;
+  }
+  #product-services-sec .card {
+    background-color: transparent !important;
+    border: none;
+    border-bottom: 2px dashed #0F0;
+    border-radius: 0;
+  }
+  #product-services-sec .service-cards {
+    margin: 0 0 0px 0;
+    text-align: center;
+  }
+  #product-services-sec .service-cards .card:hover {
+    transform: translateY(-10px);
+  }
+  #product-services-sec .service-cards .card img {
+    margin: 0px auto;
+    height: auto;
+    transition: all 0.35s ease;
+    border-radius: 0px;
+    transform: translateZ(10px);
+  }
+  #product-services-sec .service-cards .card .card-body {
+    overflow: hidden;
+    max-height: 100%;
+    transition: all 0.55s ease;
+    padding: 0px 0 0;
+  }
+  #product-services-sec .service-cards .card .card-body h2 {
+    color: #fff;
+    text-align: center;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px; 
+    letter-spacing: 0.15px;
+  }
+  #product-services-sec .service-cards .card .card-body .line2 {
+    width: 51%;
+    margin: auto;
+    background-color: #f3f3f3;
+    height: 3px;
+    margin-bottom: 8px;
+  }
+  #product-services-sec .service-cards .card .card-body p {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px; 
+    letter-spacing: 0.15px;
+    color: #ffffff;
+  }
+  #product-services-sec .service-cards .card .card-body p b {
+    color: #ffffff;
+  }
+  #ps-1 {
+    color: var(--tertiary) !important;
+    font-size: 18px;
+  }
+  #ps-2 {
+      color: var(--tertiary) !important;
+      font-size: 18px;
+  }
+
+  #os-2 ul li::marker {
+    content: "▶";
+  }
+  #ps-3{
+    color: var(--tertiary) !important;
+    font-size: 18px;
+  }
+  
+  .products-card-sec {
+    color: #ffffff;
+    position: relative;
+    margin-top: 15px;
+    overflow: hidden;
+    background-color: #24251F;
+    }

@@ -1,0 +1,28 @@
+[
+    {
+        "tag.profile.name": "kirti Keswani ",
+        "tag.profile.date": "20241231T062926",
+        "tag.profile.length": 1,
+        "tag.profile.size": 172,
+        "tag.profile.data": [
+            {
+                "tag.profile.fields": {
+                    "field1": "kirti Keswani ",
+                    "field2": "xyz",
+                    "field3": "1234567890",
+                    "field4": "kirti.keswani2001@gmail.com",
+                    "field5": "www.eou.com",
+                    "field6": "jai mata di society, opp seve kunj,gangapur road,Nashik",
+                    "field7": "IT",
+                    "field8": "Director"
+                },
+                "tag.profile.config": {
+                    "requestType": "5",
+                    "itemRecordExtra": "",
+                    "itemDescription": "kirti Keswani \nxyz\njai mata di society, opp seve kunj,gangapur road,Nashik\n1234567890\nkirti.keswani2001@gmail.com\nwww.eou.com\nDirector\nIT\n",
+                    "itemRecord": "BEGIN:VCARD\nVERSION:3.0\nFN:kirti Keswani \nORG:xyz\nADR:;;jai mata di society, opp seve kunj,gangapur road,Nashik;;;;;\nTEL:1234567890\nEMAIL:kirti.keswani2001@gmail.com\nURL:www.eou.com\nTITLE:Director\nNOTE:IT\nEND:VCARD"
+                }
+            }
+        ]
+    }
+]
