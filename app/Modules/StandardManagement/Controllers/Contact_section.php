@@ -267,40 +267,82 @@ class Contact_section extends BaseController
         $form_values = $this->request->getPost();
         $validation->setRules([
             'name' => [
-                'rules' => 'trim|required',
-                'label' => 'Name'
+                'rules' => 'trim|required|min_length[2]|max_length[50]',
+                'label' => 'Name',
+                'errors' => [
+                    'required' => 'Please enter your name',
+                    'min_length' => 'Name must be at least 2 characters long',
+                    'max_length' => 'Name cannot exceed 50 characters'
+                ]
             ],
             'email' => [
-                'rules' => 'trim|required',
-                'label' => 'Email Address'
+                'rules' => 'trim|required|valid_email',
+                'label' => 'Email Address',
+                'errors' => [
+                    'required' => 'Please enter your email address',
+                    'valid_email' => 'Please enter a valid email address'
+                ]
             ],
             'phone' => [
-                'rules' => 'trim|required',
-                'label' => 'Phone Number'
+                'rules' => 'trim|required|numeric|min_length[10]|max_length[15]',
+                'label' => 'Phone Number',
+                'errors' => [
+                    'required' => 'Please enter your phone number',
+                    'numeric' => 'Please enter only numbers',
+                    'min_length' => 'Phone number must be at least 10 digits',
+                    'max_length' => 'Phone number cannot exceed 15 digits'
+                ]
             ],
             'WhatsApp_no' => [
-                'rules' => 'trim|required',
-                'label' => 'WhatsApp Number'
+                'rules' => 'trim|required|numeric|min_length[10]|max_length[15]',
+                'label' => 'WhatsApp Number',
+                'errors' => [
+                    'required' => 'Please enter your WhatsApp number',
+                    'numeric' => 'Please enter only numbers',
+                    'min_length' => 'WhatsApp number must be at least 10 digits',
+                    'max_length' => 'WhatsApp number cannot exceed 15 digits'
+                ]
             ],
             'org_name' => [
-                'rules' => 'trim|required',
-                'label' => 'Organization Name'
+                'rules' => 'trim|required|min_length[2]|max_length[100]',
+                'label' => 'Organization Name',
+                'errors' => [
+                    'required' => 'Please enter your organization name',
+                    'min_length' => 'Organization name must be at least 2 characters long',
+                    'max_length' => 'Organization name cannot exceed 100 characters'
+                ]
             ],
             'address' => [
-                'rules' => 'trim|required',
-                'label' => 'Address'
+                'rules' => 'trim|required|min_length[5]',
+                'label' => 'Address',
+                'errors' => [
+                    'required' => 'Please enter your address',
+                    'min_length' => 'Address must be at least 5 characters long'
+                ]
             ],
-             'Location_City' => [
-                'rules' => 'trim|required',
-                'label' => 'Location,City'
+            'Location_City' => [
+                'rules' => 'trim|required|min_length[2]',
+                'label' => 'Location/City',
+                'errors' => [
+                    'required' => 'Please enter your location/city',
+                    'min_length' => 'Location must be at least 2 characters long'
+                ]
             ],
             'designation' => [
-                'rules' => 'trim|required',
-                'label' => 'Designation'
+                'rules' => 'trim|required|min_length[2]|max_length[50]',
+                'label' => 'Designation',
+                'errors' => [
+                    'required' => 'Please enter your designation',
+                    'min_length' => 'Designation must be at least 2 characters long',
+                    'max_length' => 'Designation cannot exceed 50 characters'
+                ]
             ],
             'layout' => [
-                'rules' => 'trim',
-                'label' => 'Layout'
+                'rules' => 'trim|required',
+                'label' => 'Layout',
+                'errors' => [
+                    'required' => 'Please select a layout'
+                ]
             ],
         ]);
         
