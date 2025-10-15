@@ -70,9 +70,9 @@ class Database extends Config
     public array $default = [
         'DSN'          => '',
         'hostname'     => 'localhost',
-        'username'     => 'imaginew_ezy-user',
-        'password'     => 'm1jl2m-9}%RR',
-        'database'     => 'imaginew_eztcrd-tool',
+        'username'     => 'root',
+        'password'     => '',
+        'database'     => 'mcaproject',
         'DBDriver'     => 'MySQLi',
         'DBPrefix'     => '',
         'pConnect'     => false,
