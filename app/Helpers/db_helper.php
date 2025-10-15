@@ -130,20 +130,34 @@ if (!function_exists('set_pagination')) {
 
         return $pager;
     }
+}
 
 if(!function_exists('GetConfigSettings')){
      function GetConfigSettings(){
-        $db = \Config\Database::connect();
-        $builder = $db->table('ap_config');
-        $builder->select('config_id, record_per_page, from_mail_name, from_email, record_status, change_pass_validity');
-        $query = $builder->get();
-        $result_array = $query->getResultArray();
-        foreach ($result_array as $details){
-            $config_details = $details;
+        $default_config = [
+            'config_id' => 1,
+            'record_per_page' => 10,
+            'from_mail_name' => '',
+            'from_email' => '',
+            'record_status' => 'Active',
+            'change_pass_validity' => 90 // Default 90 days password validity
+        ];
+
+        try {
+            $db = \Config\Database::connect();
+            $builder = $db->table('ap_config');
+            $builder->select('config_id, record_per_page, from_mail_name, from_email, record_status, change_pass_validity');
+            $query = $builder->get();
+            $result_array = $query->getResultArray();
+            
+            if (!empty($result_array)) {
+                // Merge with default config to ensure all keys exist
+                return array_merge($default_config, $result_array[0]);
+            }
+        } catch (\Exception $e) {
+            log_message('error', 'Failed to get config settings: ' . $e->getMessage());
         }
-        return $config_details;
-      
+
+        return $default_config;
     }
-    
-}
 }
