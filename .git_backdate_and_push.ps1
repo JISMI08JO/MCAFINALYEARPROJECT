@@ -4,10 +4,9 @@
 $repoRoot = 'D:\ezycardtool\ezycrd-standard-tool'
 $commitDate = '2025-10-15T12:00:00Z'
 $authorName = 'jismi joy'
-$authorEmail = git -C $repoRoot config user.email
-if (-not $authorEmail) { $authorEmail = 'jismi.joy@users.noreply.github.com' }
+$authorEmail = 'jismijoy2003@gmail.com'
 $remoteName = 'origin2'
-$remoteUrl = 'git@github.com:JISMI08JO/MCAFINALYEARPROJECT.git'
+$remoteUrl = 'https://github.com/JISMI08JO/MCAFINALYEARPROJECT.git'
 $branch = 'main'
 
 Write-Host "Repo root: $repoRoot"

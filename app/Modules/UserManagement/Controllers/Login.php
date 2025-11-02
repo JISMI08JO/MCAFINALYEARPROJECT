@@ -88,8 +88,7 @@ class Login extends Controller {
             $validation = \Config\Services::validation();
             $session = \Config\Services::session();
 
-            $recaptchaToken = $this->request->getPost('recaptcha_token');
-            $recaptchaData = $this->recaptcha->handleResponse($recaptchaToken);
+            // Removed reCAPTCHA validation
             $validation->setRules([
                 'username' => 'trim|required',
                 'password' => 'trim|required',
@@ -98,20 +97,34 @@ class Login extends Controller {
                 'username' => $this->request->getPost('username'),
                 'password' => $this->request->getPost('password')  
             ];
-     
-            if ($recaptchaData->success) {
+
             if(!$this->validate($validation->getRules())) {
                 return $this->index(['validation' => $validation->getErrors()]);
             } 
            $user_dtls = $this->model->UserDetails($form_values['username']);
            
            if(!empty($user_dtls)){
+            // Get configuration settings with default values
+            $config = GetConfigSettings();
+            $password_validity_days = isset($config['change_pass_validity']) ? (int)$config['change_pass_validity'] : 90;
+
+            // Check password expiry
+            $password_expired = false;
+            if (in_array($user_dtls['type'], ["TF_USER", "TF_ADMIN", "SUPER_ADMIN"])) {
+                if ($user_dtls['reset_at'] === null) {
+                    $password_expired = true;
+                } else {
+                    $last_reset = strtotime($user_dtls['reset_at']);
+                    $password_expired = (time() - $last_reset) > (86400 * $password_validity_days);
+                }
+            }
+
             $loginStatus = match (true) {
                !password_verify($form_values['password'],$user_dtls['password']) => 'invalid_password',
                $user_dtls['record_status'] !== "Active" => 'inactive_account',
                $user_dtls['is_reset']==1  => 'is_reset',
                $user_dtls['is_reset'] && (time() - strtotime($user_dtls['reset_at'])) > 86400 => 'invalid_otp',
-               $user_dtls['type'] === "TF_USER" ||$user_dtls['type'] === "TF_ADMIN" ||$user_dtls['type'] === "SUPER_ADMIN" && ($user_dtls['reset_at'] === null || (time() - strtotime($user_dtls['reset_at'])) > (86400 * GetConfigSettings()['change_pass_validity'])) => 'password_expired',
+               $password_expired => 'password_expired',
                default => 'success', // Successful login
             };
 
@@ -157,11 +170,8 @@ class Login extends Controller {
             $session->setFlashdata('error_message','Invalid Username');
             return $this->index($form_values);
                
-        }  
-    } else {
-        echo "reCAPTCHA verification failed";
+        }
     }
-  }
        
     public function getForgotPasswordForm($data = array()) {
         helper(['form', 'url']); // Correctly formatted array
